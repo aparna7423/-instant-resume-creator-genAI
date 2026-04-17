@@ -1,0 +1,8 @@
+Flask
+Flask-Cors
+PyMuPDF
+python-docx
+google-generativeai
+reportlab
+python-dotenv
+docx-mailmerge
